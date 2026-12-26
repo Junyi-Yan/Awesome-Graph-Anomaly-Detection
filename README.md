@@ -66,7 +66,7 @@ If your publication is not included here, please email to junyiyan01@163.com
 
 # Datasets
 
-| Dataset | # Nodes | # Edges | # Attributes | Size | Anomaly | Anomaly Type | Domain | Download |
+| Dataset | #&nbsp;Nodes | #&nbsp;Edges | #&nbsp;Attributes | Size | Anomaly | Anomaly Type | Domain | Download |
 | --- | ---: | ---: | ---: | --- | ---: | --- | --- | --- |
 | Cora | 2,708 | 5,429 | 1,433 | Small | 5.5% | Injected | Citation Networks | [Link](./datasets/cora.zip) |
 | CiteSeer | 3,327 | 4,732 | 3,703 | Small | 4.5% | Injected | Citation Networks | [Link]
