@@ -64,3 +64,10 @@ If your publication is not included here, please email to junyiyan01@163.com
 
 - [TKDE 26] Explainable Anomaly Detection in Dynamic Heterogeneous Graphs via Relation Evolution [[Paper](https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=11397820)] [[Code](https://github.com/anonymous-123a/ExpGraph)]
 
+# Datasets
+
+| Dataset | # Nodes | # Edges | # Attributes | Size | Anomaly | Anomaly Type | Domain | Download |
+| --- | ---: | ---: | ---: | --- | ---: | --- | --- | --- |
+| Cora | 2,708 | 5,429 | 1,433 | Small | 5.5% | Injected | Citation Networks | [Link](./datasets/cora.zip) |
+| CiteSeer | 3,327 | 4,732 | 3,703 | Small | 4.5% | Injected | Citation Networks | [Link]
+
